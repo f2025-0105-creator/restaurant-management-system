@@ -1,0 +1,7 @@
+1 150 Burger
+2 300 Pizza
+3 200 Pasta
+4 100 Salad
+5 50 Coffee
+6 30 Tea
+8 800 shakes
